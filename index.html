@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?= $domainTitle ?> | Экспертный консалтинг</title>
+    
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='20' y='20' width='60' height='60' rx='10' fill='none' stroke='%23888' stroke-width='8'/><path d='M30 50 L70 50 M50 30 L50 70' stroke='%23fff' stroke-width='8' stroke-linecap='round'/></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white">
+
+    <header class="header" id="header">
+        <div class="container header__container">
+            <a href="./#home" class="header__logo">
+                <span class="logo__dot"></span>
+                <?= $domainTitle ?>
+            </a>
+            
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li><a href="./#home" class="header__link">Главная</a></li>
+                    <li><a href="./#strategies" class="header__link">Стратегии</a></li>
+                    <li><a href="./#services" class="header__link">Услуги</a></li>
+                    <li><a href="./#expertise" class="header__link">Экспертиза</a></li>
+                    <li><a href="./#cases" class="header__link">Кейсы</a></li>
+                </ul>
+            </nav>
+
+            <a href="./#contact" class="btn btn--outline header__btn">Связаться</a>
+
+            <button class="burger" aria-label="Menu">
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div id="hero-canvas-container"></div> <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Инновационные стратегии.<br>
+                        <span class="text-accent">Технология нового поколения.</span>
+                    </h1>
+                    <p class="hero__description">
+                        <?= $domainTitle ?> — это передовая цифровая инфраструктура и решения, которые меняют правила игры на европейском рынке.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#contact" class="btn btn--primary">Начать сейчас</a>
+                        <a href="#strategies" class="btn btn--ghost">Узнать детали &darr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="strategies" class="strategies">
+            <div class="container strategies__grid">
+                
+                <div class="strategies__left">
+                    <h2 class="strategies__title" data-aos="fade-right">
+                        Решения, которые <br>
+                        <span class="text-accent">меняют правила игры</span>
+                    </h2>
+                    <p class="strategies__subtitle">
+                        Мы не просто консультируем — мы внедряем передовую цифровую инфраструктуру, адаптированную под реалии европейского рынка.
+                    </p>
+                </div>
+        
+                <div class="strategies__right">
+                    
+                    <div class="strategy-card" data-speed="1.1">
+                        <div class="strategy-card__image-wrap">
+                            <img src="/img/three.jpg" alt="Innovation" class="floating-img">
+                        </div>
+                        <div class="strategy-card__content">
+                            <span class="strategy-card__num">01</span>
+                            <h3 class="strategy-card__title">Инновационная стратегия</h3>
+                            <p>Практики, применимые уже сегодня, для обеспечения устойчивого роста и масштабирования проекта.</p>
+                        </div>
+                    </div>
+        
+                    <div class="strategy-card" data-speed="1.3">
+                        <div class="strategy-card__image-wrap">
+                            <img src="/img/one.jpg" alt="Expertise" class="floating-img">
+                        </div>
+                        <div class="strategy-card__content">
+                            <span class="strategy-card__num">02</span>
+                            <h3 class="strategy-card__title">Экспертная поддержка</h3>
+                            <p>Методологии, доказавшие свою эффективность на всех этапах — от идеи до выхода на рынок Италии.</p>
+                        </div>
+                    </div>
+        
+                    <div class="strategy-card" data-speed="1.2">
+                        <div class="strategy-card__image-wrap">
+                            <img src="/img/two.jpg" alt="Infrastructure" class="floating-img">
+                        </div>
+                        <div class="strategy-card__content">
+                            <span class="strategy-card__num">03</span>
+                            <h3 class="strategy-card__title">Цифровая экосистема</h3>
+                            <p>Создание надежной базы для управления процессами с использованием AI-инструментов.</p>
+                        </div>
+                    </div>
+        
+                </div>
+            </div>
+        </section>
+        <section id="services" class="services">
+            <div class="services__bg-glow" id="services-glow"></div>
+        
+            <div class="container">
+                <div class="services__header" data-aos="fade-up">
+                    <span class="tag">Наши возможности</span>
+                    <h2 class="services__main-title">Экспертные решения <br>для вашего роста</h2>
+                </div>
+        
+                <div class="services__list">
+                    <div class="service-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service-item__left">
+                            <span class="service-item__num">01</span>
+                            <h3 class="service-item__title">Стратегический аудит</h3>
+                        </div>
+                        <div class="service-item__right">
+                            <p>Полный анализ текущей цифровой инфраструктуры и выявление точек роста в условиях рынка ЕС.</p>
+                            <a href="#contact" class="service-item__link">Запросить доступ <span>&rarr;</span></a>
+                        </div>
+                    </div>
+        
+                    <div class="service-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service-item__left">
+                            <span class="service-item__num">02</span>
+                            <h3 class="service-item__title">AI-интеграция</h3>
+                        </div>
+                        <div class="service-item__right">
+                            <p>Внедрение современных AI-инструментов для автоматизации консалтинговых процессов и аналитики.</p>
+                            <a href="#contact" class="service-item__link">Узнать детали <span>&rarr;</span></a>
+                        </div>
+                    </div>
+        
+                    <div class="service-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="service-item__left">
+                            <span class="service-item__num">03</span>
+                            <h3 class="service-item__title">Масштабирование</h3>
+                        </div>
+                        <div class="service-item__right">
+                            <p>Разработка пошагового пути расширения проекта на международном уровне с минимальными рисками.</p>
+                            <a href="#contact" class="service-item__link">Начать сейчас <span>&rarr;</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="expertise" class="expertise">
+            <div class="container">
+                <div class="expertise__grid">
+                    <div class="expertise__item">
+                        <div class="expertise__number" data-target="15">0</div>
+                        <p class="expertise__text">Лет успешной практики в Италии</p>
+                    </div>
+                    <div class="expertise__item">
+                        <div class="expertise__number" data-target="500">0</div>
+                        <p class="expertise__text">Реализованных проектов</p>
+                    </div>
+                    <div class="expertise__item">
+                        <div class="expertise__number" data-target="24">0</div>
+                        <p class="expertise__text">Часа экспертной поддержки</p>
+                    </div>
+                    <div class="expertise__item">
+                        <div class="expertise__number" data-target="98">0</div>
+                        <p class="expertise__text">% Роста эффективности</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="cases" class="blog">
+            <div class="container">
+                <div class="blog__header">
+                    <h2 class="blog__title" data-aos="fade-right">Инсайты и аналитика</h2>
+                    <a href="#contact" class="btn btn--ghost">Все статьи &rarr;</a>
+                </div>
+        
+                <div class="blog__list">
+                    <article class="blog-card" data-aos="fade-up">
+                        <div class="blog-card__meta">
+                            <span class="blog-card__date">18 Февраля, 2026</span>
+                            <span class="blog-card__tag">Стратегия</span>
+                        </div>
+                        <h3 class="blog-card__heading">
+                            <a href="#contact">Технологии нового поколения в управлении активами</a>
+                        </h3>
+                        <p class="blog-card__excerpt">Как передовая цифровая инфраструктура меняет правила игры для среднего бизнеса в Европе.</p>
+                        <a href="#contact" class="blog-card__link">Читать далее</a>
+                    </article>
+        
+                    <article class="blog-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="blog-card__meta">
+                            <span class="blog-card__date">12 Февраля, 2026</span>
+                            <span class="blog-card__tag">Инновации</span>
+                        </div>
+                        <h3 class="blog-card__heading">
+                            <a href="#contact">AI-инструменты для реальных задач бизнеса</a>
+                        </h3>
+                        <p class="blog-card__excerpt">Разбираем пошаговый путь внедрения нейросетей в консалтинговые процессы без лишних сложностей.</p>
+                        <a href="#contact" class="blog-card__link">Читать далее</a>
+                    </article>
+        
+                    <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="blog-card__meta">
+                            <span class="blog-card__date">05 Февраля, 2026</span>
+                            <span class="blog-card__tag">Кейсы</span>
+                        </div>
+                        <h3 class="blog-card__heading">
+                            <a href="#contact">Масштабирование проектов: опыт <?= $domainTitle ?></a>
+                        </h3>
+                        <p class="blog-card__excerpt">Методологии, доказавшие эффективность при выходе на международные рынки в 2026 году.</p>
+                        <a href="#contact" class="blog-card__link">Читать далее</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact">
+            <div class="container contact__grid">
+                <div class="contact__info" data-aos="fade-right">
+                    <h2 class="contact__title">Начните путь <br><span class="text-accent">к инновациям</span></h2>
+                    <p class="contact__text">Заполните форму, и наш эксперт свяжется с вами для бесплатной консультации по всем вопросам развития вашего проекта в Европе.</p>
+                    
+                    <div class="contact__details">
+                        <div class="contact__item">
+                            <span>Телефон:</span>
+                            <a href="tel:+390697639143">+39 06 97639143</a>
+                        </div>
+                        <div class="contact__item">
+                            <span>Email:</span>
+                            <a href="mailto:hello@<?= $fullDomain ?>">hello@<?= $fullDomain ?></a>
+                        </div>
+                        <div class="contact__item">
+                            <span>Локация:</span>
+                            <p>Via dei Condotti, 10, Roma, Italy</p>
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="contact__form-wrap" data-aos="fade-left">
+                    <form id="ajax-form" class="contact__form">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Ваше имя" required class="contact__input">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email" required class="contact__input">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" id="phone-input" placeholder="Телефон" required class="contact__input">
+                        </div>
+                        
+                        <div class="form-captcha">
+                            <label id="captcha-label" class="captcha-text">Сколько будет 5 + 3?</label>
+                            <input type="number" id="captcha-input" placeholder="Ответ" required class="contact__input contact__input--small">
+                        </div>
+        
+                        <label class="checkbox-label">
+                            <input type="checkbox" required>
+                            <span>Согласен на обработку персональных данных</span>
+                        </label>
+        
+                        <button type="submit" class="btn btn--primary btn--full">Отправить запрос</button>
+                        
+                        <div id="form-success" class="form-status success">Сообщение успешно отправлено!</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__col">
+                <a href="./#home" class="footer__logo"><?= $domainTitle ?></a>
+                <p class="footer__tagline">Инновационные стратегии для переосмысления вашего подхода к развитию.</p>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Навигация</h4>
+                <ul class="footer__list">
+                    <li><a href="./#home">Главная</a></li>
+                    <li><a href="./#strategies">Стратегии</a></li>
+                    <li><a href="./#services">Услуги</a></li>
+                    <li><a href="./#cases">Кейсы</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Документы</h4>
+                <ul class="footer__list">
+                    <li><a href="./privacy.php">Privacy Policy</a></li>
+                    <li><a href="./cookies.php">Cookie Policy</a></li>
+                    <li><a href="./terms.php">Terms of Service</a></li>
+                    <li><a href="./return.php">Return Policy</a></li>
+                    <li><a href="./disclaimer.php">Disclaimer</a></li>
+                    <li><a href="./contact.php">Contact Us</a></li>
+                    <li><a href="./personal-data-policy.php">Data Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Контакты</h4>
+                <ul class="footer__contacts">
+                    <li><a href="tel:+390697639143">+39 06 97639143</a></li>
+                    <li><a href="mailto:solutions@<?= $fullDomain ?>">solutions@<?= $fullDomain ?></a></li>
+                    <li><address>Via dei Condotti, 10, 00187 Roma RM, Italy</address></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer__bottom">
+            <p>&copy; <?= date('Y') ?> <?= $domainTitle ?>. Все права защищены.</p>
+        </div>
+    </footer>
+    <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-menu__nav">
+            <a href="./#home" class="mobile-link">Главная</a>
+            <a href="./#strategies" class="mobile-link">Стратегии</a>
+            <a href="./#services" class="mobile-link">Услуги</a>
+            <a href="./#expertise" class="mobile-link">Экспертиза</a>
+            <a href="./#blog" class="mobile-link">Блог</a>
+            <a href="./#contact" class="mobile-link">Связаться</a>
+        </nav>
+    </div>
+    
+    <div id="cookie-popup" class="cookie-popup">
+        <div class="cookie-popup__content">
+            <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie политике</a>.</p>
+            <button id="cookie-accept" class="btn btn--outline btn--small">Принять</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
