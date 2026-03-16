@@ -1,12 +1,15 @@
 :root {
-    --bg-black: #0a0a0a;
-    --bg-card: #141414;
-    --text-main: #ffffff;
-    --text-muted: #888888;
-    --accent: #ffffff;
-    --gray-dark: #1f1f1f;
-    --transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
-    --font-main: 'Inter', sans-serif;
+    --bg-black: #16161d;
+    --bg-card: #12161f;
+
+
+    --text-main: #9cccfc;
+    --text-muted: #83b4f8;
+
+    --accent: #6366f1;
+    --gray-dark: #1e293b;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --font-main: 'Inter', system-ui, sans-serif;
     --font-heading: 'Sora', sans-serif;
 }
 

@@ -1,8 +1,3 @@
-/**
- * PROJECT: <?= $domainTitle ?>
- * ROLE: AI Web Design Assistant
- * STACK: GSAP, Three.js, AOS
- */
 
 document.addEventListener('DOMContentLoaded', () => {
     console.log('⚡ Initializing engine for <?= $fullDomain ?>...');
